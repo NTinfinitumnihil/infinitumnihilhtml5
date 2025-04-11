@@ -1,0 +1,145 @@
+/* 
+ * Main stylesheet for Infinitum Nihil
+ * Modern, minimal design with fluid typography and layouts
+ */
+
+/* Modern CSS reset */
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+/* Set up fluid typography and smooth scrolling */
+html {
+    font-size: clamp(16px, 1vw, 22px);
+    scroll-behavior: smooth;
+}
+
+/* Base body styling with CSS Grid for footer placement */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Verdana", Arial, sans-serif;
+    background-color: #000;
+    background: radial-gradient(circle at center, #111 0%, #000 100%);
+    color: #fff;
+    display: grid;
+    min-height: 100vh;
+    grid-template-rows: 1fr auto;
+    line-height: 1.6;
+}
+
+/* Enhance video performance with GPU acceleration */
+video {
+    max-width: 100%;
+    height: auto;
+    will-change: transform;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Links styling with subtle transition */
+a {
+    color: #fff;
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+a:hover, a:focus {
+    opacity: 0.7;
+    text-decoration: underline;
+}
+
+/* Main content area */
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    text-align: center;
+    animation: fadeIn 2s ease;
+}
+
+/* Tagline styling */
+.tagline {
+    margin: 1rem 0 0.5rem;
+    font-size: clamp(0.875rem, 1.2vw, 1rem);
+}
+
+/* Quote styling */
+.quote {
+    max-width: 35ch;
+    margin: 1rem auto;
+    font-style: italic;
+    opacity: 0.9;
+    font-size: clamp(0.9rem, 1.5vw, 1.2rem);
+    line-height: 1.6;
+}
+
+/* Footer styling */
+footer {
+    padding: 1rem;
+    text-align: center;
+    font-size: clamp(0.7rem, 1vw, 0.9rem);
+    opacity: 0.8;
+    width: 100%;
+    max-width: 40rem;
+    margin: 0 auto;
+}
+
+.footer-links {
+    margin-bottom: 0.5rem;
+}
+
+.footer-note {
+    margin-top: 0.5rem;
+}
+
+/* Animation keyframes */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Media queries for responsiveness */
+@media (max-width: 768px) {
+    main {
+        padding: 0.8rem;
+    }
+    
+    video {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 480px) {
+    html {
+        font-size: 14px;
+    }
+    
+    footer {
+        padding: 0.8rem;
+    }
+}
+
+/* Print styles for better paper output */
+@media print {
+    body {
+        background: #fff;
+        color: #000;
+    }
+    
+    video {
+        display: none;
+    }
+    
+    main, footer {
+        color: #000;
+    }
+    
+    a {
+        color: #000;
+        text-decoration: underline;
+    }
+}

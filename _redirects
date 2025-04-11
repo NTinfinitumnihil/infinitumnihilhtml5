@@ -1,0 +1,11 @@
+# Redirect HTTP to HTTPS
+http://infinitum-nihil.com/* https://infinitum-nihil.com/:splat 301!
+http://www.infinitum-nihil.com/* https://infinitum-nihil.com/:splat 301!
+
+# Ensure trailing slashes on directories
+/privacy /privacy/ 301
+/impressum /impressum/ 301
+/vdp /vdp/ 301
+
+# Backup redirects for old pages (if needed)
+# /old-page /new-page 301

@@ -1,0 +1,108 @@
+/* 
+ * VDP (Vulnerability Disclosure Program) specific styles
+ * Extends the main stylesheet with styles for VDP pages
+ */
+
+/* Body class for VDP pages */
+.page-vdp {
+    display: flex;
+    flex-direction: column;
+    background: #000;
+}
+
+/* Container for consistent width */
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Header styling */
+header {
+    padding: 1.5rem 0;
+    background: rgba(10, 10, 10, 0.8);
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: normal;
+}
+
+header nav {
+    margin-top: 0.5rem;
+}
+
+header a {
+    font-size: 0.9rem;
+}
+
+/* Main content area */
+.page-vdp main {
+    flex: 1;
+    display: block;
+    padding: 0 0 2rem 0;
+    animation: none;
+}
+
+/* Frame container styles */
+.iframe-container {
+    background-color: #fff;
+    border-radius: 4px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+/* Responsive iframe */
+.responsive-iframe {
+    width: 100%;
+    border: none;
+    height: 1000px;
+    display: block;
+}
+
+/* Page navigation */
+.page-nav {
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+.page-nav a {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.page-nav a:hover {
+    background: rgba(255, 255, 255, 0.1);
+    text-decoration: none;
+}
+
+/* Footer modifications for VDP page */
+.page-vdp footer {
+    background: rgba(10, 10, 10, 0.8);
+    padding: 1.5rem 0;
+    margin-top: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .responsive-iframe {
+        height: 800px;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 1rem 0;
+    }
+    
+    .responsive-iframe {
+        height: 600px;
+    }
+}

@@ -1,0 +1,108 @@
+/* 
+ * Page-specific styles for regular content pages
+ * Used for privacy policy, impressum, etc.
+ */
+
+/* Body class for content pages */
+.page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background: #000;
+}
+
+/* Container for consistent width */
+.container {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Header styling */
+header {
+    padding: 1.5rem 0;
+    background: rgba(10, 10, 10, 0.8);
+    margin-bottom: 2rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    font-weight: normal;
+}
+
+header nav {
+    margin-top: 0.5rem;
+}
+
+header a {
+    font-size: 0.9rem;
+}
+
+/* Main content area */
+.page main {
+    flex: 1;
+    display: block;
+    padding: 0 0 2rem 0;
+    animation: none;
+}
+
+/* Content styling */
+.content {
+    background: rgba(20, 20, 20, 0.7);
+    padding: 2rem;
+    border-radius: 4px;
+    line-height: 1.6;
+}
+
+.content h2 {
+    font-size: clamp(1.2rem, 2vw, 1.5rem);
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: normal;
+}
+
+.content h3 {
+    font-size: clamp(1rem, 1.5vw, 1.2rem);
+    margin-top: 1.2rem;
+    margin-bottom: 0.8rem;
+    font-weight: normal;
+}
+
+.content p {
+    margin-bottom: 1rem;
+}
+
+.content ul, .content ol {
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.content li {
+    margin-bottom: 0.5rem;
+}
+
+/* Footer modifications */
+.page footer {
+    background: rgba(10, 10, 10, 0.8);
+    padding: 1.5rem 0;
+    margin-top: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .content {
+        padding: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header {
+        padding: 1rem 0;
+    }
+    
+    .content {
+        padding: 1rem;
+    }
+}

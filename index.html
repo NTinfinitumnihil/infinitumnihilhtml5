@@ -34,8 +34,10 @@
 <body>
     <main>
         <!-- Main logo video with optimized attributes -->
-        <video autoplay muted loop playsinline>
+        <video autoplay muted loop playsinline preload="auto" poster="images/IN_logo.jpg">
             <source src="images/IN_logo.mp4" type="video/mp4">
+            <!-- Fallback message for browsers that don't support video -->
+            <p>infinitum nihil</p>
         </video>
         
         <!-- Year and brand text -->

@@ -31,11 +31,23 @@ body {
 /* Enhance video performance with GPU acceleration */
 video {
     max-width: 100%;
+    width: 400px; /* Set a default width */
     height: auto;
     will-change: transform;
     object-fit: contain;
     display: block;
-    margin: 0 auto;
+    margin: 0 auto 20px;
+    background-color: transparent; /* Ensure no background shows */
+    outline: none; /* Remove default focus outline */
+    /* Add better loading behavior */
+    loading: "lazy";
+}
+
+/* Ensure video works well on mobile */
+@media (max-width: 480px) {
+    video {
+        width: 90%;
+    }
 }
 
 /* Links styling with subtle transition */

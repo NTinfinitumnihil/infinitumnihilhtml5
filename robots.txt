@@ -1,0 +1,52 @@
+# robots.txt for infinitum-nihil.com
+
+User-agent: *
+# Allow main page
+Allow: /
+Allow: /index.html
+Allow: /images/
+Allow: /css/
+Allow: /js/
+
+# Disallow policy pages
+Disallow: /impressum/
+Disallow: /privacy/
+Disallow: /vdp/
+
+# Disallow old or unnecessary files
+Disallow: /artifacts/
+Disallow: /*.js$
+Disallow: /*.md$
+Disallow: /_*
+
+# Block specific bots more aggressively
+User-agent: GPTBot
+Disallow: /impressum/
+Disallow: /privacy/
+Disallow: /vdp/
+
+User-agent: ChatGPT-User
+Disallow: /impressum/
+Disallow: /privacy/
+Disallow: /vdp/
+
+User-agent: Google-Extended
+Disallow: /impressum/
+Disallow: /privacy/
+Disallow: /vdp/
+
+User-agent: FacebookBot
+Disallow: /impressum/
+Disallow: /privacy/
+Disallow: /vdp/
+
+User-agent: Twitterbot
+Disallow: /impressum/
+Disallow: /privacy/
+Disallow: /vdp/
+
+# Set crawl delay to minimize resource usage
+Crawl-delay: 10
+
+# Sitemap (optional - create later if needed)
+# Sitemap: https://infinitum-nihil.com/sitemap.xml

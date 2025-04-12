@@ -16,3 +16,13 @@
 
 /favicon.ico
   Cache-Control: public, max-age=604800
+  
+# Add noindex directives for policy pages
+/impressum/*
+  X-Robots-Tag: noindex, nofollow
+  
+/privacy/*
+  X-Robots-Tag: noindex, nofollow
+  
+/vdp/*
+  X-Robots-Tag: noindex, nofollow

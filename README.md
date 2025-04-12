@@ -55,3 +55,5 @@ http-server
 ## Credits
 
 Design and implementation: Infinitum Nihil
+
+Last updated: April 11, 2025

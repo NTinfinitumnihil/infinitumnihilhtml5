@@ -54,6 +54,16 @@ header a {
     padding: 2rem;
     border-radius: 4px;
     line-height: 1.6;
+    color: #fff;
+}
+
+/* Style Termly embed for dark background */
+.content iframe {
+    background: white;
+    padding: 1rem;
+    border-radius: 4px;
+    width: 100%;
+    min-height: 600px;
 }
 
 .content h2 {

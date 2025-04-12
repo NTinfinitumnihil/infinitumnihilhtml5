@@ -19,8 +19,7 @@ body {
     margin: 0;
     padding: 0;
     font-family: "Verdana", Arial, sans-serif;
-    background-color: #000;
-    background: radial-gradient(circle at center, #111 0%, #000 100%);
+    background-color: #000000;
     color: #fff;
     display: grid;
     min-height: 100vh;
@@ -41,6 +40,9 @@ video {
     outline: none; /* Remove default focus outline */
     /* Add better loading behavior */
     loading: "lazy";
+    /* Remove any perception of a video "box" */
+    border: none;
+    box-shadow: none;
 }
 
 /* Ensure video works well on mobile */

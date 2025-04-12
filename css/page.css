@@ -8,7 +8,7 @@
     display: flex;
     flex-direction: column;
     min-height: 100vh;
-    background: #000;
+    background: #000000; /* Pure black to match main page */
     overflow-y: auto; /* Enable vertical scrolling */
     overflow-x: hidden; /* Prevent horizontal scrolling */
 }
@@ -24,7 +24,7 @@
 /* Header styling */
 header {
     padding: 0.8rem 0;
-    background: rgba(10, 10, 10, 0.8);
+    background: #000000; /* Pure black to match main page */
     margin-bottom: 1.5rem;
     text-align: center; /* Center all header content */
 }
@@ -55,9 +55,9 @@ header a {
 
 /* Content styling */
 .content {
-    background: rgba(20, 20, 20, 0.7);
+    background: #000000; /* Pure black to match main page */
     padding: 1.5rem;
-    border-radius: 3px;
+    border-radius: 0; /* Remove border radius for cleaner look */
     line-height: 1.3;
     color: #fff;
     font-size: 10px;
@@ -118,7 +118,7 @@ header a {
 /* Footer modifications */
 .page footer {
     position: relative; /* Not fixed on content pages */
-    background: rgba(10, 10, 10, 0.8);
+    background: #000000; /* Pure black to match main page */
     padding: 0.5rem 0;
     margin-top: auto;
     width: 100%;

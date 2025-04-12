@@ -53,9 +53,20 @@ video {
 }
 
 /* Ensure video works well on mobile */
-@media (max-width: 480px) {
+@media (max-width: 768px) {
     video {
         width: 90%;
+        max-width: 90vw;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+    video {
+        width: 85%;
+        max-width: 85vw;
     }
 }
 
@@ -97,6 +108,8 @@ main {
     text-align: center;
     animation: fadeIn 2s ease;
     margin-top: 5vh; /* Push content down slightly */
+    width: 100%;
+    max-width: 100vw;
 }
 
 /* Tagline styling */

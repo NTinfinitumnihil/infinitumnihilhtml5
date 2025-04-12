@@ -12,7 +12,11 @@
 html {
     font-size: 16px; /* Base font size, not fluid */
     scroll-behavior: smooth;
-    overflow: hidden; /* Prevent scrollbars */
+}
+
+/* Only hide overflow on the main page */
+html:not(.page) {
+    overflow: hidden; /* Prevent scrollbars on main page only */
 }
 
 /* Base body styling with CSS Grid for footer placement */

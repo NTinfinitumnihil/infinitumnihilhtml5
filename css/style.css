@@ -8,10 +8,11 @@
     box-sizing: border-box;
 }
 
-/* Set up fluid typography and smooth scrolling */
+/* Set up typography and smooth scrolling */
 html {
-    font-size: clamp(16px, 1vw, 22px);
+    font-size: 16px; /* Base font size, not fluid */
     scroll-behavior: smooth;
+    overflow: hidden; /* Prevent scrollbars */
 }
 
 /* Base body styling with CSS Grid for footer placement */
@@ -32,12 +33,12 @@ body {
 /* Enhance video performance with GPU acceleration */
 video {
     max-width: 100%;
-    width: 400px; /* Set a default width */
+    width: 450px; /* Slightly larger to match original */
     height: auto;
     will-change: transform;
     object-fit: contain;
     display: block;
-    margin: 0 auto 20px;
+    margin: 0 auto 10px; /* Less bottom margin */
     background-color: transparent; /* Ensure no background shows */
     outline: none; /* Remove default focus outline */
     /* Add better loading behavior */
@@ -72,15 +73,13 @@ video {
     background: rgba(255,255,255,0.1);
 }
 
-/* Links styling with subtle transition */
+/* Links styling with minimal aesthetics */
 a {
     color: #fff;
     text-decoration: none;
-    transition: opacity 0.3s ease;
 }
 
 a:hover, a:focus {
-    opacity: 0.7;
     text-decoration: underline;
 }
 
@@ -90,22 +89,23 @@ main {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 1rem;
+    padding: 0;
     text-align: center;
     animation: fadeIn 2s ease;
+    margin-top: 5vh; /* Push content down slightly */
 }
 
 /* Tagline styling */
 .tagline {
-    margin: 0.5rem 0 0.5rem;
+    margin: 0.3rem 0 0.3rem;
     font-size: 10px;
     text-transform: lowercase; /* Match original style */
 }
 
 /* Quote styling */
 .quote {
-    max-width: 35ch;
-    margin: 0.7rem auto;
+    max-width: 38ch;
+    margin: 0.4rem auto;
     font-style: normal; /* Not italic, matching original */
     opacity: 0.9;
     font-size: 10px;
@@ -115,22 +115,26 @@ main {
 
 /* Footer styling */
 footer {
-    padding: 0.5rem;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 8px;
+    width: 36rem;
+    max-width: calc(100vw - 16px);
+    margin: 0 auto;
     text-align: center;
     font-size: 9px;
     opacity: 0.8;
-    width: 100%;
-    max-width: 40rem;
-    margin: 0 auto;
     text-transform: lowercase; /* Match original style */
+    padding: 0;
 }
 
 .footer-links {
-    margin-bottom: 0.3rem;
+    margin-bottom: 2px;
 }
 
 .footer-note {
-    margin-top: 0.3rem;
+    margin-top: 2px;
     font-size: 8px; /* Even smaller text for the note */
 }
 
